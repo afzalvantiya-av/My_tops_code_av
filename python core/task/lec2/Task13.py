@@ -1,0 +1,10 @@
+nub1=int(input("Enter the number 1 :"))
+nub2=int(input("Enter the number 2 :"))
+
+print("Addition is :",nub1+nub2)
+print("Subtraction is :",nub1-nub2)
+print("multipication is :",nub1*nub2)
+print("Division is :",nub1/nub2)
+print("Floor division is :",nub1//nub2)
+print("Modulus is :",nub1%nub2)
+print("Exponential is :",nub1**nub2)
